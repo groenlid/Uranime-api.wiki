@@ -10,3 +10,6 @@ A connection attribute is something that defines the connection and tells the sy
 
 ## Connection-Attribute-Types
 A table that defines what kind of connection-attributes are available.
+Types of connections:
+* Season: Fetch season from site. 
+* Manuel mapping: Don't do any automatic mapping. (Locks the show)
