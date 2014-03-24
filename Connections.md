@@ -9,4 +9,4 @@ Durarara! (uranime) <----Connection----> Durarara! (anidb)
 A connection attribute is something that defines the connection and tells the system what to get or send to/from the associated site.
 
 ## Connection-Attribute-Types
-A table that defines what kind of connection-attributes are availiable.
+A table that defines what kind of connection-attributes are available.
