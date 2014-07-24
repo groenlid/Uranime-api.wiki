@@ -10,7 +10,6 @@ Types of connections:
 * Seasons: Fetch season from site. Requires you to have a seasons array as well. 
 * Manual mapping: Don't do any automatic mapping. (Locks the show for the scrapers but not the admins/moderators)
 * Clone: Clone the anime episodes into uranime.
-* Special: 
 
 ## Examples
 
