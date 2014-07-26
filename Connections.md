@@ -10,7 +10,7 @@ A table that defines what kind of connection-attributes are available.
 * Manual mapping: Don't do any automatic mapping. (Locks the show for the scrapers but not the admins/moderators)
 * Clone: Clone the anime episodes into uranime. This is the same as a full passthrough
 
-## Scenarios (x/x = main-entries/episodes)
+## Scenarios
 * Anime: Break Blade (Movies). 
 
 c = collection, e[1-9] entry 1-9
