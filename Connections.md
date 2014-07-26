@@ -4,12 +4,11 @@ The connection system is based on three tables.
 A connection is a "link" between two entities (uranime and an external source). The entities can be shows, episodes etc.
 Durarara! (uranime) <---- Connection ----> Durarara! (anidb)
 
-## Connection-Attribute-Types
+## Mapping
 A table that defines what kind of connection-attributes are available.
-Types of connections:
 * Seasons: Fetch season from site. Requires you to have a seasons array as well. 
 * Manual mapping: Don't do any automatic mapping. (Locks the show for the scrapers but not the admins/moderators)
-* Clone: Clone the anime episodes into uranime.
+* Clone: Clone the anime episodes into uranime. This is the same as a full passthrough
 
 ## Scenarios (x/x = main-entries/episodes)
 * Anime: Break Blade (Movies). 
